@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A public, privacy-sanitized summary of an authorized patient portal security assessment.">
+    <meta name="theme-color" content="#102a43">
+    <title>Mediroza | Portal Security Assessment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Mediroza assessment home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>MEDIROZA <span class="brand-light">/ SECURITY</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#assessment">Assessment</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#report">Report</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="status-dot"></span> AUTHORIZED LAB ASSESSMENT</p>
+          <h1>Stronger security<br><span>starts with visibility.</span></h1>
+          <p class="hero-copy">A focused review of patient-portal input handling, document protection, and information exposure — prepared as a privacy-sanitized public summary.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="Assessment-Report-Public.pdf">View the report <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#evidence">Explore evidence <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="privacy-note"><span aria-hidden="true">✦</span> Patient identifiers, passwords, and hashes are not included.</p>
+        </div>
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+        <div class="hero-card" aria-label="Assessment overview">
+          <span class="hero-card-icon" aria-hidden="true">+</span>
+          <p class="card-kicker">ASSESSMENT SNAPSHOT</p>
+          <p class="hero-card-title">Patient portal</p>
+          <p class="hero-card-subtitle">Security review</p>
+          <div class="mini-rule"><span></span></div>
+          <div class="card-status"><span class="status-dot"></span> Public summary sanitized</div>
+        </div>
+      </section>
+
+      <section class="section assessment-section" id="assessment">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-dark">SCOPE AT A GLANCE</p>
+          <h2>Three areas reviewed.<br><span>One goal: reduce exposure.</span></h2>
+          <p class="section-copy">The lab exercise considered common security risks that can affect patient portals and their generated documents.</p>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-card">
+            <span class="focus-number">01</span>
+            <span class="focus-icon icon-teal" aria-hidden="true">⌘</span>
+            <h3>Input handling</h3>
+            <p>SQL injection risk and safer query practices.</p>
+            <span class="card-tag">VALIDATE &amp; PARAMETERIZE</span>
+          </article>
+          <article class="focus-card">
+            <span class="focus-number">02</span>
+            <span class="focus-icon icon-blue" aria-hidden="true">▤</span>
+            <h3>Document security</h3>
+            <p>PDF protection and controlled access to reports.</p>
+            <span class="card-tag">ENCRYPT &amp; CONTROL ACCESS</span>
+          </article>
+          <article class="focus-card">
+            <span class="focus-number">03</span>
+            <span class="focus-icon icon-violet" aria-hidden="true">◉</span>
+            <h3>Information exposure</h3>
+            <p>Limiting sensitive data in views, exports, and logs.</p>
+            <span class="card-tag">MINIMIZE DISCLOSURE</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="recommendation-band">
+        <div class="recommendation-inner">
+          <div>
+            <p class="eyebrow eyebrow-light">PRACTICAL NEXT STEPS</p>
+            <h2>Build safer defaults<br>into every workflow.</h2>
+          </div>
+          <ul class="recommendation-list">
+            <li><span>01</span> Use parameterized queries and server-side validation.</li>
+            <li><span>02</span> Protect reports with strong encryption and access controls.</li>
+            <li><span>03</span> Minimize sensitive data in screens, exports, and logs.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section evidence-section" id="evidence">
+        <div class="section-heading heading-inline">
+          <div>
+            <p class="eyebrow eyebrow-dark">REDACTED VISUAL RECORD</p>
+            <h2>Evidence, made<br><span>safe to share.</span></h2>
+          </div>
+          <p class="section-copy">Sensitive content is covered in these public copies. Original source evidence is excluded from the repository.</p>
+        </div>
+        <div class="evidence-grid">
+          <figure class="evidence-card">
+            <a href="evidence/public/portal-access-redacted.png">
+              <img src="evidence/public/portal-access-redacted.png" alt="Portal screenshot with target address, contact details, and report details redacted" loading="lazy">
+            </a>
+            <figcaption><span class="evidence-index">01 / PORTAL</span><strong>Portal access view</strong><span>Identifiers and contact details redacted</span></figcaption>
+          </figure>
+          <figure class="evidence-card">
+            <a href="evidence/public/pdf-decryption-output-redacted.png">
+              <img src="evidence/public/pdf-decryption-output-redacted.png" alt="PDF command screenshot with sensitive output redacted" loading="lazy">
+            </a>
+            <figcaption><span class="evidence-index">02 / DOCUMENTS</span><strong>PDF security review</strong><span>Command output and report text redacted</span></figcaption>
+          </figure>
+          <figure class="evidence-card">
+            <a href="evidence/public/password-audit-output-redacted.png">
+              <img src="evidence/public/password-audit-output-redacted.png" alt="Password audit screenshot with passwords, hashes, and report text redacted" loading="lazy">
+            </a>
+            <figcaption><span class="evidence-index">03 / AUDIT</span><strong>Password audit view</strong><span>Passwords and hashes redacted</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="report-section" id="report">
+        <div class="report-panel">
+          <div class="report-copy">
+            <p class="eyebrow eyebrow-light">THE PUBLIC EDITION</p>
+            <h2>Clear findings.<br><span>Respectful handling.</span></h2>
+            <p>The concise report summarizes the assessment themes and practical recommendations without including patient details or sensitive source data.</p>
+            <a class="button button-light" href="Assessment-Report-Public.pdf" download>Download the PDF <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="report-preview">
+            <iframe src="Assessment-Report-Public.pdf#toolbar=0&navpanes=0" title="Sanitized patient portal security assessment report"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>MEDIROZA <span class="brand-light">/ SECURITY</span></span>
+      </a>
+      <p>Authorized lab assessment · Public edition sanitized for privacy</p>
+      <a class="back-to-top" href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

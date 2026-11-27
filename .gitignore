@@ -1,0 +1,9 @@
+*.txt
+*.hash
+hash*.txt
+
+# Local source evidence contains sensitive information; publish only redacted copies.
+/Week4-Mediroza-Report.md.pdf
+/evidence/SQL Injection trial 3 successful login.png
+/evidence/qpdf result snip.png
+/evidence/patient reports pdf passwords cracked.png
