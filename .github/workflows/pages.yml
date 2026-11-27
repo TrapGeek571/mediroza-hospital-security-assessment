@@ -3,6 +3,12 @@ name: Deploy project showcase
 on:
   push:
     branches: [main]
+    paths:
+      - .github/workflows/pages.yml
+      - Assessment-Report-Public.pdf
+      - evidence/public/**
+      - index.html
+      - styles.css
   workflow_dispatch:
 
 permissions:

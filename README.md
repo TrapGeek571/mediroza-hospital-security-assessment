@@ -9,7 +9,7 @@
 [![Evidence](https://img.shields.io/badge/evidence-redacted-4A6FA5?style=for-the-badge)](#evidence)
 [![Report](https://img.shields.io/badge/report-PDF-AD5D3A?style=for-the-badge)](Assessment-Report-Public.pdf)
 
-[Open the animated project showcase](index.html) · [Read the public report](Assessment-Report-Public.pdf)
+[Open the animated project showcase (GitHub Pages)](https://trapgeek571.github.io/mediroza-hospital-security-assessment/) · [Read the public report](Assessment-Report-Public.pdf)
 
 </div>
 
@@ -56,6 +56,8 @@ The images below are redacted for privacy. Select an image to view it at full si
 [View or download the sanitized assessment report (PDF)](Assessment-Report-Public.pdf)
 
 GitHub can preview the PDF in-browser; the [project showcase](index.html) also includes an embedded report viewer when published with GitHub Pages.
+
+To publish the showcase, set the repository's **Settings → Pages → Build and deployment → Source** to **GitHub Actions**, then run **Deploy project showcase** from the Actions tab. Future changes to the site files deploy automatically.
 
 ## Recommendations
 
